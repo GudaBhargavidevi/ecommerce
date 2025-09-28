@@ -1,0 +1,290 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+}
+
+nav {
+  background: #003366;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.main-content {
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #003366;
+}
+
+.box {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form input, form select, form button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f8ff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  text-align: right;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.event-section {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #e8f1ff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.event-section h1 {
+  text-align: center;
+  color: #1e2a46;
+  margin-bottom: 10px;
+}
+
+.event-section p {
+  text-align: center;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.event-card {
+  background-color: white;
+  border-left: 5px solid #2196F3;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.event-card h2 {
+  color: #0d47a1;
+  margin-top: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background-color: #e0e0e0;
+  margin-top: 50px;
+}
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f8ff;
+}
+
+/* Header */
+header {
+  background-color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+nav {
+  background: #003366;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a,
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+/* Main Content Area */
+.main-content {
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #003366;
+}
+
+/* General Box Style */
+.box {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Styling */
+form {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form input,
+form select,
+form button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+/* Cards Section */
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Event Section */
+.event-section {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #e8f1ff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.event-section h1 {
+  text-align: center;
+  color: #1e2a46;
+  margin-bottom: 10px;
+}
+
+.event-section p {
+  text-align: center;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.event-card {
+  background-color: white;
+  border-left: 5px solid #2196F3;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.event-card h2 {
+  color: #0d47a1;
+  margin-top: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background-color: #001f3f;
+  color: white;
+  margin-top: 50px;
+}
+
+footer a {
+  color: #66ccff;
+  text-decoration: none;
+}
+footer {
+  background: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+footer a {
+  color: #66ccff;
+  text-decoration: none;
+}
